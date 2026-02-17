@@ -12,30 +12,30 @@ const plans = [
     name: "Beta",
     price: "$129",
     period: "/month",
-    description: "Full automation suite at our lowest price — limited availability.",
+    description: "Everything you need to get started — at our lowest price while spots last.",
     features: [
-      "Dedicated text-based automation",
-      "White-labeled to your brand",
-      "Automated scheduling & reminders",
-      "Auto follow-up sequences",
-      "24-hour deployment",
+      "Text replies handled for you",
+      "Branded to your business",
+      "Appointment booking & reminders",
+      "Automatic follow-ups",
+      "Ready in 24 hours",
       "Priority support",
     ],
     active: true,
-    cta: "Start Automating",
+    cta: "Get Started",
     badge: "Limited Spots",
   },
   {
     name: "Standard",
     price: "$229",
     period: "/month",
-    description: "Advanced automation for scaling operations.",
+    description: "For businesses ready to do more.",
     features: [
       "Everything in Beta",
-      "Multi-workflow automation",
-      "Multi-staff routing",
-      "Automation analytics",
-      "Custom trigger rules",
+      "Multiple text workflows",
+      "Route to different staff",
+      "Performance reports",
+      "Custom rules",
       "Dedicated account manager",
     ],
     active: false,
@@ -46,14 +46,14 @@ const plans = [
     name: "Executive",
     price: "$329",
     period: "/month",
-    description: "Enterprise-grade automation for established businesses.",
+    description: "For established businesses that want the full package.",
     features: [
       "Everything in Standard",
-      "Unlimited automated conversations",
-      "Revenue pipeline tracking",
-      "Team workflow management",
-      "API integrations",
-      "White-glove deployment",
+      "Unlimited conversations",
+      "Revenue tracking",
+      "Team management",
+      "App integrations",
+      "White-glove setup",
     ],
     active: false,
     cta: "Coming Soon",
@@ -64,15 +64,15 @@ const plans = [
 export default function Pricing() {
   return (
     <Section id="pricing">
-      {/* Glow accent */}
+      {/* Soft glow */}
       <div className="pointer-events-none absolute inset-0">
-        <div className="absolute left-1/2 top-1/2 h-[500px] w-[700px] -translate-x-1/2 -translate-y-1/2 rounded-full bg-violet-600/[0.04] blur-[120px]" />
+        <div className="absolute left-1/2 top-1/2 h-[400px] w-[600px] -translate-x-1/2 -translate-y-1/2 rounded-full bg-violet-50/80 blur-[100px]" />
       </div>
 
       <Container className="relative">
         <SectionHeading
           badge="Pricing"
-          title="Simple, Transparent Pricing"
+          title="Simple, Honest Pricing"
           subtitle="No contracts. No hidden fees. Cancel anytime."
         />
 
@@ -85,13 +85,13 @@ export default function Pricing() {
               transition={{ duration: 0.3, ease: [0.16, 1, 0.3, 1] }}
               className={`relative rounded-2xl border transition-all duration-300 ${
                 plan.active
-                  ? "z-10 border-violet-500/30 bg-surface p-8 shadow-xl shadow-violet-600/10 md:scale-105 md:p-9"
-                  : "border-white/[0.06] bg-surface/50 p-7 opacity-60"
+                  ? "z-10 border-violet-300 bg-white p-8 shadow-xl shadow-violet-600/10 md:scale-105 md:p-9"
+                  : "border-black/[0.06] bg-surface p-7 opacity-60"
               }`}
             >
               {/* Active glow ring */}
               {plan.active && (
-                <div className="absolute -inset-px rounded-2xl bg-gradient-to-b from-violet-500/30 via-violet-500/5 to-transparent" />
+                <div className="absolute -inset-px rounded-2xl bg-gradient-to-b from-violet-300/40 via-violet-200/10 to-transparent" />
               )}
 
               <div className="relative">
@@ -99,7 +99,7 @@ export default function Pricing() {
                   className={`inline-block rounded-full px-3 py-1 text-xs font-semibold ${
                     plan.active
                       ? "bg-violet-600 text-white"
-                      : "bg-white/[0.06] text-muted"
+                      : "bg-surface text-muted"
                   }`}
                 >
                   {plan.badge}
@@ -121,7 +121,7 @@ export default function Pricing() {
                 <ul className="mt-6 space-y-2.5">
                   {plan.features.map((feature) => (
                     <li key={feature} className="flex items-start gap-2.5 text-sm text-body">
-                      <svg width="16" height="16" viewBox="0 0 16 16" fill="none" className={`mt-0.5 shrink-0 ${plan.active ? "text-violet-400" : "text-muted"}`}>
+                      <svg width="16" height="16" viewBox="0 0 16 16" fill="none" className={`mt-0.5 shrink-0 ${plan.active ? "text-violet-600" : "text-muted"}`}>
                         <path d="M13.3 4L6 11.3 2.7 8" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
                       </svg>
                       {feature}
@@ -131,7 +131,7 @@ export default function Pricing() {
 
                 <div className="mt-7">
                   <Button
-                    href={plan.active ? "mailto:hello@apexvision.io?subject=Beta Access Request" : undefined}
+                    href={plan.active ? "mailto:hello@apexvision.io?subject=I want to get started" : undefined}
                     variant={plan.active ? "primary" : "secondary"}
                     disabled={!plan.active}
                     className="w-full"

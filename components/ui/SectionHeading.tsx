@@ -17,11 +17,11 @@ export default function SectionHeading({
   center = true,
 }: SectionHeadingProps) {
   return (
-    <div className={`mb-16 md:mb-20 ${center ? "text-center" : ""}`}>
+    <div className={`mb-14 md:mb-16 ${center ? "text-center" : ""}`}>
       {badge && (
         <motion.span
           variants={fadeInUp}
-          className="mb-4 inline-block rounded-full border border-violet-500/20 bg-violet-500/10 px-4 py-1.5 text-sm font-medium text-violet-400"
+          className="mb-4 inline-block rounded-full border border-violet-200 bg-violet-50 px-4 py-1.5 text-sm font-medium text-violet-600"
         >
           {badge}
         </motion.span>
@@ -35,7 +35,7 @@ export default function SectionHeading({
       {subtitle && (
         <motion.p
           variants={fadeInUp}
-          className={`mt-5 text-lg leading-relaxed text-body ${center ? "mx-auto max-w-2xl" : "max-w-2xl"}`}
+          className={`mt-4 text-lg leading-relaxed text-body ${center ? "mx-auto max-w-2xl" : "max-w-2xl"}`}
         >
           {subtitle}
         </motion.p>

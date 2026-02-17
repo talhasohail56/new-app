@@ -25,16 +25,16 @@ export default function Button({
 
   const variants = {
     primary:
-      "bg-violet-600 text-white shadow-lg shadow-violet-600/25 hover:shadow-xl hover:shadow-violet-600/35 hover:bg-violet-500",
+      "bg-violet-600 text-white shadow-lg shadow-violet-600/20 hover:shadow-xl hover:shadow-violet-600/30 hover:bg-violet-500",
     secondary:
-      "bg-white/[0.06] text-primary border border-white/[0.1] hover:bg-white/[0.1] hover:border-white/[0.15]",
+      "bg-violet-50 text-violet-700 border border-violet-200 hover:bg-violet-100 hover:border-violet-300",
     ghost: "bg-transparent text-body hover:text-primary",
   };
 
   const sizes = {
     sm: "px-5 py-2.5 text-sm",
     md: "px-7 py-3.5 text-[15px]",
-    lg: "px-9 py-4 text-base",
+    lg: "px-8 py-4 text-base sm:px-9",
   };
 
   const disabledClass = disabled

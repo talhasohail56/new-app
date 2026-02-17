@@ -6,7 +6,7 @@ const productLinks = [
   { label: "How It Works", href: "#how-it-works" },
   { label: "Features", href: "#benefits" },
   { label: "Pricing", href: "#pricing" },
-  { label: "Security", href: "#trust" },
+  { label: "Why Us", href: "#trust" },
 ];
 
 const companyLinks = [
@@ -22,12 +22,12 @@ const legalLinks = [
 
 export default function Footer() {
   return (
-    <footer className="border-t border-white/[0.06] bg-[#08080C]">
+    <footer className="border-t border-black/[0.06] bg-white">
       <Container>
         {/* Main footer grid */}
-        <div className="grid gap-12 py-16 md:grid-cols-12 md:gap-8 md:py-20">
+        <div className="grid gap-10 py-14 sm:grid-cols-2 md:grid-cols-12 md:gap-8 md:py-20">
           {/* Brand column */}
-          <div className="md:col-span-5">
+          <div className="sm:col-span-2 md:col-span-5">
             <div className="flex items-center gap-2.5">
               <div className="flex h-8 w-8 items-center justify-center rounded-lg bg-violet-600">
                 <span className="text-xs font-black text-white">AV</span>
@@ -37,12 +37,12 @@ export default function Footer() {
               </span>
             </div>
             <p className="mt-4 max-w-xs text-sm leading-relaxed text-body">
-              Automated text-based systems that book appointments, respond to
-              customers, and follow up — all without lifting a finger.
+              We handle your customer texts — booking appointments, sending
+              reminders, and following up — so you can focus on what you do best.
             </p>
             <a
               href="mailto:hello@apexvision.io"
-              className="mt-5 inline-flex items-center gap-2 text-sm font-medium text-violet-400 transition-colors hover:text-violet-300"
+              className="mt-5 inline-flex items-center gap-2 text-sm font-medium text-violet-600 transition-colors hover:text-violet-500"
             >
               <svg
                 width="16"
@@ -117,16 +117,16 @@ export default function Footer() {
         </div>
 
         {/* Bottom bar */}
-        <div className="flex flex-col items-center justify-between gap-4 border-t border-white/[0.06] py-6 md:flex-row">
+        <div className="flex flex-col items-center justify-between gap-4 border-t border-black/[0.06] py-6 md:flex-row">
           <p className="text-xs text-muted">
             &copy; {new Date().getFullYear()} Apex Vision. All rights reserved.
           </p>
           <div className="flex items-center gap-1.5 text-xs text-muted">
             <span className="relative flex h-1.5 w-1.5">
-              <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-green-400 opacity-60" />
-              <span className="relative inline-flex h-1.5 w-1.5 rounded-full bg-green-400" />
+              <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-green-500 opacity-50" />
+              <span className="relative inline-flex h-1.5 w-1.5 rounded-full bg-green-500" />
             </span>
-            All systems operational
+            All systems running
           </div>
         </div>
       </Container>

@@ -7,9 +7,9 @@ import Button from "@/components/ui/Button";
 
 const navLinks = [
   { label: "How It Works", href: "#how-it-works" },
-  { label: "Benefits", href: "#benefits" },
+  { label: "Features", href: "#benefits" },
   { label: "Pricing", href: "#pricing" },
-  { label: "Trust", href: "#trust" },
+  { label: "Why Us", href: "#trust" },
 ];
 
 export default function Navbar() {
@@ -30,7 +30,7 @@ export default function Navbar() {
         transition={{ duration: 0.6, ease: [0.16, 1, 0.3, 1] }}
         className={`fixed left-0 right-0 top-0 z-50 transition-all duration-500 ${
           scrolled
-            ? "border-b border-white/[0.06] bg-[#08080C]/80 py-3 backdrop-blur-xl"
+            ? "border-b border-black/[0.06] bg-white/80 py-3 shadow-sm backdrop-blur-xl"
             : "bg-transparent py-5"
         }`}
       >
@@ -38,7 +38,7 @@ export default function Navbar() {
           <div className="flex items-center justify-between">
             {/* Logo */}
             <a href="#" className="flex items-center gap-2.5">
-              <div className="flex h-9 w-9 items-center justify-center rounded-xl bg-violet-600 shadow-lg shadow-violet-600/30">
+              <div className="flex h-9 w-9 items-center justify-center rounded-xl bg-violet-600 shadow-lg shadow-violet-600/20">
                 <span className="text-sm font-black text-white">AV</span>
               </div>
               <span className="text-lg font-extrabold tracking-tight text-primary">
@@ -57,16 +57,16 @@ export default function Navbar() {
                   {link.label}
                 </a>
               ))}
-              <div className="ml-1 h-5 w-px bg-white/[0.08]" />
+              <div className="ml-1 h-5 w-px bg-black/[0.08]" />
               <Button href="#pricing" size="sm">
-                Start Automating
+                Get Started
               </Button>
             </div>
 
             {/* Mobile toggle */}
             <button
               onClick={() => setMobileOpen(!mobileOpen)}
-              className="flex h-10 w-10 items-center justify-center rounded-xl border border-white/[0.08] md:hidden"
+              className="flex h-10 w-10 items-center justify-center rounded-xl border border-black/[0.08] md:hidden"
               aria-label="Menu"
             >
               <div className="flex flex-col gap-1.5">
@@ -96,7 +96,7 @@ export default function Navbar() {
             animate={{ opacity: 1, y: 0 }}
             exit={{ opacity: 0, y: -10 }}
             transition={{ duration: 0.3 }}
-            className="fixed inset-x-0 top-[68px] z-40 border-b border-white/[0.06] bg-[#08080C]/95 backdrop-blur-xl md:hidden"
+            className="fixed inset-x-0 top-[68px] z-40 border-b border-black/[0.06] bg-white/95 shadow-lg backdrop-blur-xl md:hidden"
           >
             <div className="flex flex-col gap-1 px-6 py-4">
               {navLinks.map((link) => (
@@ -104,14 +104,14 @@ export default function Navbar() {
                   key={link.href}
                   href={link.href}
                   onClick={() => setMobileOpen(false)}
-                  className="rounded-xl px-4 py-3 text-sm font-medium text-body transition-colors hover:bg-white/[0.04] hover:text-primary"
+                  className="rounded-xl px-4 py-3 text-sm font-medium text-body transition-colors hover:bg-violet-50 hover:text-primary"
                 >
                   {link.label}
                 </a>
               ))}
-              <div className="mt-2 border-t border-white/[0.06] pt-4">
+              <div className="mt-2 border-t border-black/[0.06] pt-4">
                 <Button href="#pricing" size="sm" className="w-full">
-                  Start Automating
+                  Get Started
                 </Button>
               </div>
             </div>

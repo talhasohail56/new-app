@@ -2,14 +2,14 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Apex Vision — Business Automation Through Text",
+  title: "Apex Vision — We Handle Your Customer Texts, Automatically",
   description:
-    "Automate customer responses, scheduling, reminders, and follow-ups — all through text messaging. Deploy in 24 hours.",
+    "We respond to your customers, book appointments, send reminders, and follow up — all through text. You don't lift a finger.",
   keywords: ["business automation", "text automation", "service business", "automated scheduling"],
   openGraph: {
-    title: "Apex Vision — Business Automation Through Text",
+    title: "Apex Vision — We Handle Your Customer Texts, Automatically",
     description:
-      "Automate customer responses, scheduling, and follow-ups through text. Deploy in 24 hours.",
+      "We respond to your customers, book appointments, and follow up through text. You don't lift a finger.",
     type: "website",
   },
 };
@@ -20,9 +20,8 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className="dark">
+    <html lang="en">
       <body className="antialiased">
-        <div className="noise-overlay" aria-hidden="true" />
         {children}
       </body>
     </html>

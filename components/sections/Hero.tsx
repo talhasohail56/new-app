@@ -10,21 +10,11 @@ import { fadeInUp, staggerContainer, slideInRight } from "@/lib/animations";
 export default function Hero() {
   return (
     <section className="relative overflow-hidden pb-16 pt-24 sm:pb-20 sm:pt-28 md:min-h-screen md:pb-24 md:pt-36 lg:pt-40">
-      {/* Background glow effects */}
+      {/* Soft background accents */}
       <div className="pointer-events-none absolute inset-0">
-        <div className="absolute -right-40 top-0 h-[700px] w-[700px] rounded-full bg-violet-600/[0.07] blur-[150px]" />
-        <div className="absolute -left-20 bottom-0 h-[500px] w-[600px] rounded-full bg-violet-500/[0.04] blur-[120px]" />
-        <div className="absolute left-1/2 top-1/3 h-[400px] w-[400px] -translate-x-1/2 rounded-full bg-violet-600/[0.03] blur-[100px]" />
+        <div className="absolute -right-40 top-0 h-[600px] w-[600px] rounded-full bg-violet-100/60 blur-[120px]" />
+        <div className="absolute -left-20 bottom-0 h-[400px] w-[500px] rounded-full bg-violet-50/80 blur-[100px]" />
       </div>
-
-      {/* Subtle grid pattern */}
-      <div
-        className="pointer-events-none absolute inset-0 opacity-[0.03]"
-        style={{
-          backgroundImage: `linear-gradient(rgba(255,255,255,0.06) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,0.06) 1px, transparent 1px)`,
-          backgroundSize: "64px 64px",
-        }}
-      />
 
       <Container className="relative">
         <div className="grid items-center gap-12 md:grid-cols-[1fr_auto] md:gap-16 lg:gap-20">
@@ -35,27 +25,27 @@ export default function Hero() {
             animate="visible"
             className="max-w-xl text-center md:text-left"
           >
-            <Badge pulse>Now automating businesses across Texas</Badge>
+            <Badge pulse>Now serving businesses across Texas</Badge>
 
             <motion.h1
               variants={fadeInUp}
               className="mt-7 text-[clamp(2.5rem,5.5vw,4.25rem)] font-black leading-[1.06] tracking-[-0.03em] text-primary"
             >
-              Your Business,
+              We Handle Your
               <br />
-              <span className="bg-gradient-to-r from-violet-400 to-violet-600 bg-clip-text text-transparent">
-                Fully Automated
+              <span className="bg-gradient-to-r from-violet-500 to-violet-700 bg-clip-text text-transparent">
+                Customer Texts
               </span>
               <br />
-              Through Text
+              So You Don&apos;t Have To
             </motion.h1>
 
             <motion.p
               variants={fadeInUp}
               className="mx-auto mt-6 max-w-md text-[17px] leading-[1.7] text-body md:mx-0"
             >
-              Automate customer responses, scheduling, reminders, and follow-ups —
-              all running 24/7 through your text message app. Zero manual work.
+              We reply to customers, book appointments, send reminders, and
+              follow up — all through text. You don&apos;t lift a finger.
             </motion.p>
 
             <motion.div
@@ -63,7 +53,7 @@ export default function Hero() {
               className="mt-9 flex flex-col items-center gap-3 sm:flex-row sm:justify-center md:justify-start"
             >
               <Button href="#pricing" size="lg">
-                Start Automating
+                Get Started
               </Button>
               <Button href="#how-it-works" variant="secondary" size="lg">
                 See How It Works
@@ -73,14 +63,14 @@ export default function Hero() {
             {/* Trust row */}
             <motion.div
               variants={fadeInUp}
-              className="mt-10 flex flex-wrap items-center justify-center gap-5 border-t border-white/[0.06] pt-7 md:justify-start"
+              className="mt-10 flex flex-wrap items-center justify-center gap-5 border-t border-black/[0.06] pt-7 md:justify-start"
             >
-              {["Live in 24 hours", "Runs 24/7 on autopilot", "Cancel anytime"].map(
+              {["Ready in 24 hours", "Runs around the clock", "Cancel anytime"].map(
                 (item) => (
                   <div key={item} className="flex items-center gap-2">
-                    <div className="flex h-5 w-5 items-center justify-center rounded-full bg-violet-500/20">
+                    <div className="flex h-5 w-5 items-center justify-center rounded-full bg-violet-100">
                       <svg width="11" height="11" viewBox="0 0 11 11" fill="none">
-                        <path d="M2 5.5l2.5 2.5L9 3" stroke="#A78BFA" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" />
+                        <path d="M2 5.5l2.5 2.5L9 3" stroke="#7C3AED" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" />
                       </svg>
                     </div>
                     <span className="text-[13px] font-medium text-muted">{item}</span>
@@ -90,7 +80,7 @@ export default function Hero() {
             </motion.div>
           </motion.div>
 
-          {/* Right — Automation Dashboard (desktop) */}
+          {/* Right — Dashboard (desktop) */}
           <motion.div
             variants={slideInRight}
             initial="hidden"

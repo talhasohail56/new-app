@@ -14,12 +14,12 @@ export default function Badge({ children, pulse = false, className = "" }: Badge
   return (
     <motion.div
       variants={fadeInUp}
-      className={`inline-flex items-center gap-2.5 rounded-full border border-violet-500/20 bg-violet-500/10 px-4 py-2 text-sm font-medium text-violet-400 ${className}`}
+      className={`inline-flex items-center gap-2.5 rounded-full border border-violet-200 bg-violet-50 px-4 py-2 text-sm font-medium text-violet-600 ${className}`}
     >
       {pulse && (
         <span className="relative flex h-2 w-2">
-          <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-violet-400 opacity-60" />
-          <span className="relative inline-flex h-2 w-2 rounded-full bg-violet-400" />
+          <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-violet-500 opacity-50" />
+          <span className="relative inline-flex h-2 w-2 rounded-full bg-violet-500" />
         </span>
       )}
       {children}

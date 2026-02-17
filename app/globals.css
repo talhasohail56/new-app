@@ -2,10 +2,10 @@
 @import "tailwindcss";
 
 @theme {
-  --color-primary: #F0F0F5;
-  --color-body: #A1A1B5;
-  --color-muted: #6B6B80;
-  --color-surface: #111118;
+  --color-primary: #1A1A2E;
+  --color-body: #555570;
+  --color-muted: #8E8EA0;
+  --color-surface: #F7F7F9;
   --font-sans: 'Plus Jakarta Sans', system-ui, sans-serif;
 }
 
@@ -15,28 +15,14 @@ html {
 
 body {
   font-family: var(--font-sans);
-  background-color: #08080C;
+  background-color: #FFFFFF;
   color: var(--color-body);
   overflow-x: hidden;
 }
 
 ::selection {
-  background: rgba(124, 58, 237, 0.35);
-  color: #F0F0F5;
-}
-
-.noise-overlay {
-  position: fixed;
-  top: 0;
-  left: 0;
-  width: 100%;
-  height: 100%;
-  pointer-events: none;
-  z-index: 40;
-  opacity: 0.03;
-  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)'/%3E%3C/svg%3E");
-  background-repeat: repeat;
-  background-size: 256px 256px;
+  background: rgba(124, 58, 237, 0.15);
+  color: #1A1A2E;
 }
 
 ::-webkit-scrollbar {
@@ -48,10 +34,10 @@ body {
 }
 
 ::-webkit-scrollbar-thumb {
-  background: rgba(124, 58, 237, 0.25);
+  background: rgba(124, 58, 237, 0.2);
   border-radius: 3px;
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: rgba(124, 58, 237, 0.45);
+  background: rgba(124, 58, 237, 0.35);
 }
